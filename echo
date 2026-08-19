@@ -1,0 +1,28 @@
+ Volume in drive E has no label.
+ Volume Serial Number is 504F-46CB
+
+ Directory of E:\
+
+
+ Directory of E:\Develop\idea-ws\springcloud-all-2026\consumer-servivce
+
+2026-08-15  02:50    <DIR>          .
+2026-08-16  04:05    <DIR>          ..
+2026-08-15  02:49    <DIR>          .mvn
+2026-08-15  02:50             1,347 pom.xml
+2026-08-15  02:49    <DIR>          src
+               1 File(s)          1,347 bytes
+
+ Directory of E:\Develop\idea-ws\springcloud-all-2026
+
+2026-08-16  04:05    <DIR>          .
+2026-08-15  02:00    <DIR>          ..
+2026-08-16  03:56    <DIR>          .idea
+2026-08-15  02:00    <DIR>          .mvn
+2026-08-16  00:17    <DIR>          .proxyai
+2026-08-15  02:50    <DIR>          consumer-servivce
+2026-08-16  04:05                 0 echo
+2026-08-15  02:50             2,783 pom.xml
+2026-08-15  02:47    <DIR>          provider-service
+               2 File(s)          2,783 bytes
+               7 Dir(s)  566,357,786,624 bytes free

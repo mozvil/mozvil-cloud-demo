@@ -1,0 +1,11 @@
+{
+    "checkpointId": "c601854f-e604-44be-8ed2-f0f500ff4b98",
+    "createdAt": "2026-08-15T17:23:08.220880800Z",
+    "nodePath": "tombstone",
+    "lastOutput": null,
+    "messageHistory": [],
+    "version": 3,
+    "properties": {
+        "tombstone": true
+    }
+}
